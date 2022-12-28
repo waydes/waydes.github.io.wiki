@@ -1,1 +1,1 @@
-(<a rel="me" href="https://mstdn.social/@waydes">Mastodon</a>)
+<a rel="me" href="https://mstdn.social/@waydes">Mastodon</a>
